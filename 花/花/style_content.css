@@ -1,0 +1,65 @@
+/* style_content.css - 供其他 5 個內容頁面使用 */
+body {
+    font-family: 'Arial', '微軟正黑體', sans-serif;
+    background-color: #FFFFFF; /* 白色背景 */
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #4682B4; /* 鋼藍色 */
+    color: white;
+    padding: 15px 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2em;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+}
+
+nav li {
+    margin-right: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: normal;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ADD8E6; /* 淺藍色 */
+}
+
+main {
+    padding: 40px 50px;
+    line-height: 1.6;
+    min-height: 70vh;
+}
+
+main h2, main h3 {
+    color: #4682B4;
+    border-bottom: 2px solid #DCDCDC;
+    padding-bottom: 5px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+footer {
+    background-color: #DCDCDC;
+    color: #333;
+    padding: 10px 0;
+    text-align: center;
+    border-top: 1px solid #CCC;
+}
